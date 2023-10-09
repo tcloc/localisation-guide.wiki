@@ -60,7 +60,7 @@ Along with terminology, it is important to be consistent with grammar and the st
 * Keep the wording in an UI element the same.
 ## 3	Graphics
 ### 3.1	Culture Appropriateness
-It is important to research your target markets before selecting images or colour schemes for your graphical interface to avoid cultural faux pas. Certain images may cause offence and colours may convey different meanings in different cultures. 
+It is important to research your target markets before selecting images or colour schemes for your graphical interface to avoid cultural _faux pas_. Certain images may cause offence and colours may convey different meanings in different cultures. 
 * Work with local experts or someone who is familiar with the target audience to determine the appropriateness of colour choice, visual style, photos and other illustrations.
 * If possible, use universally understood icons or localise them for each locale.
 
