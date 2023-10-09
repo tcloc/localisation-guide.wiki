@@ -132,7 +132,7 @@ Communication between the product developers and localisation specialists is key
 ### 4.4	Testing
 The localisation process can be greatly improved by giving localisation specialists access to the product so that they can visualise both the source and target texts in context.
 * Allow translators to view an actual app or software UI so that they can see every label, message and tooltip as it appears to users.
-* For best results, work with translators or Language Service Providers (LSPs) that use CAT tools specialised in software localisation and enable translators to visualise the corresponding dialog boxes and UI elements as they translate. 
+* For best results, work with translators or Language Service Providers (LSPs) that use CAT tools specialised in software localisation, enabling translators to visualise the corresponding dialog boxes and UI elements as they translate. 
 * Involve localisers in testing and give them a chance to tweak the translation after testing.
 ## 5	Technical Considerations
 ### 5.1	Placeholders and Variables
