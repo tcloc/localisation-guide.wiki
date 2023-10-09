@@ -28,6 +28,30 @@ It is much easier for language specialists to localise a product when the UI tex
 * Keep text as short as possible but long enough to make sense.
 * Write in complete sentences wherever possible, such as messages without character limits.
 
+* Ensure that your text is free from typos and grammar mistakes.
+* Ask someone who isn’t familiar with the product if they understand the text.
+### 2.2	Tone of Voice
+When UI text is written in a neutral tone, it is more translatable and therefore better for localisation.
+* Avoid slang or colloquial expressions as these are often difficult to translate.
+* Try to aim for gender neutrality.
+* Avoid cultural references if possible as they can be perceived differently in other countries.
+### 2.3	Terminology
+The consistent use of terminology is crucial for localisation. Using different terms for the same thing – or the same term for different things – only causes confusion. 
+* Use the same term for a certain concept and don’t mix terms.
+* Work closely with the localisation team to develop a glossary of commonly used terms.
+* Try to formalise terminology at the beginning of a project.
+* Choose terms that are more translatable, i.e. where there is less chance of confusion.
+### 2.4	Consistency
+Along with terminology, it is important to be consistent with grammar and the structure of your UI text.
+* Keep terminology consistent.
+* Be consistent with verb tenses.
+* Be consistent with the form of address.
+* Keep the wording in an UI element the same.
+## 3	Graphics
+### 3.1	Culture Appropriateness
+It is important to research your target markets before selecting images or colour schemes for your graphical interface to avoid cultural faux pas. Certain images may cause offence and colours may convey different meanings in different cultures. 
+* Work with local experts or someone who is familiar with the target audience to determine the appropriateness of colour choice, visual style, photos and other illustrations.
+* If possible, use universally understood icons or localise them for each locale.
 
-***
+
 
