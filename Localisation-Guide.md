@@ -155,7 +155,7 @@ Consider user preferences: don’t assume that users want the default settings b
 <p><strong>Currencies </strong>Along with these differences in punctuation, the currency symbol is sometimes placed before the amount, in some countries afterwards.</p>
 
 ***
-## 5.6	UI Design
+### 5.6	UI Design
 How you design the UI will affect whether it is displayed correctly after localisation. With a static design, it’s likely that the localised UI will not appear as intended.
 * Use a dynamic layout that allows for both text expansion and text contraction. That way, even if the UI is localised into other languages with content that is much longer or shorter, the design of the UI won’t be affected.
 * Avoid using fixed width/height constraints for buttons, text fields, dialog boxes and other UI elements.
