@@ -187,7 +187,7 @@ Variables such as dates and times, currencies, units of measurement and phone nu
 
 ***
 <p align="center"><strong>Numbers </strong>Some countries use a decimal point, others a decimal comma. Likewise, the thousands separator can be a space, full stop, comma or apostrophe.</p>
-<p align="center"><strong>Currencies </strong>Along with these differences in punctuation, the currency symbol is sometimes placed before the amount, in some countries afterwards.</p>
+<p align="center"><strong>Currencies </strong>Along with these differences in punctuation, the currency symbol is sometimes placed before the amount, in some countries after.</p>
 
 ***
 ### 5.6	UI Design
