@@ -164,7 +164,7 @@ Some fonts offer various alphabets and can support your localised UI better, whi
 <p align="center">➔	You can find a list of the most commonly used Unicode fonts on Wikipedia: 
  <a href="https://en.wikipedia.org/wiki/Unicode_font#List_of_Unicode_fonts" > List of Unicode fonts </a></p>
 <p align="center">➔	Unicode fonts are available to download for free from SIL International:
- <a href="https://en.wikipedia.org/wiki/Unicode_font#List_of_Unicode_fonts" > International Unicode fonts </a></p>
+ <a href="https://software.sil.org/fonts/" > International Unicode fonts </a></p>
 
 ***
 
