@@ -41,6 +41,11 @@ When UI text is written in a neutral tone, it is more translatable and therefore
 * Try to aim for gender neutrality.
 * Avoid cultural references if possible as they can be perceived differently in other countries.
 ### 2.3	Terminology
+
+<p align="center">
+    <img width="600" src="https://github.com/tcloc/localisation-guide/blob/main/Terminology.jpg" alt="Image illustrating terminology">
+</p>
+
 The consistent use of terminology is crucial for localisation. Using different terms for the same thing – or the same term for different things – only causes confusion. 
 * Use the same term for a certain concept and don’t mix terms.
 * Work closely with the localisation team to develop a glossary of commonly used terms.
@@ -58,10 +63,11 @@ It is important to research your target markets before selecting images or colou
 * Work with local experts or someone who is familiar with the target audience to determine the appropriateness of colour choice, visual style, photos and other illustrations.
 * If possible, use universally understood icons or localise them for each locale.
 
-***
-Some cultures interpret a pointing finger as a rude or insulting gesture.
 
-***
+<p align="center">
+    <img width="30" src="https://github.com/tcloc/localisation-guide/blob/main/Warning symbol.png" alt="Image illustrating localization">
+ <strong> Some cultures interpret a pointing finger as a rude or insulting gesture.</strong></p>
+
 * Collaborate with UI or UX designers and the localisation teams to ensure that the graphics  align with the intended message once they have been translated.
 * Engage local users or testers to evaluate localised graphics.
 * Avoid illustrations that are culturally specific to one locale, for example, an image of a sports celebrity may not be recognised in another culture.
@@ -93,6 +99,11 @@ Graph and chart legends or image captions are difficult to translate when they c
 * Maintain a version control system for graphic files to ensure localised graphics are organised and can be easily managed during updates and revisions.
 ## 4	Context
 ### 4.1	Product Onboarding
+
+<p align="center">
+    <img width="600" src="https://github.com/tcloc/localisation-guide/blob/main/Onboarding.jpg" alt="Illustration depicting onboarding">
+</p>
+
 Without a clear description or a visual demonstration of the product, language specialists have very little context about the elements that they are localising, and therefore make a direct translation, which can lead to problems.
 * If possible, organise a kick-off or onboarding meeting with the localisation team.
 * Provide a presentation of the product.
@@ -153,7 +164,12 @@ Some fonts offer various alphabets and can support your localised UI better, whi
 [SIL International Unicode fonts](https://software.sil.org/fonts/)
 * Adapt the font size depending on the available space.
 ### 5.5	Local Conventions
+
+<p align="center">
+    <img width="600" src="https://github.com/tcloc/localisation-guide/blob/main/Currency.jpg" alt="Illustration depicting different currencies">
+</p>
 Variables such as dates and times, currencies, units of measurement and phone numbers should be displayed in the correct format according to the device’s locale.
+
 * Use libraries to get your product to detect the right defaults, for example, whether temperatures should be shown in Celsius or Fahrenheit or in which format dates should be displayed.
 
 ***
@@ -168,8 +184,26 @@ Consider user preferences: don’t assume that users want the default settings b
 
 ***
 ### 5.6	UI Design
+
 How you design the UI will affect whether it is displayed correctly after localisation. With a static design, it’s likely that the localised UI will not appear as intended.
 * Use a dynamic layout that allows for both text expansion and text contraction. That way, even if the UI is localised into other languages with content that is much longer or shorter, the design of the UI won’t be affected.
+
+<p align="center">
+    <img width="600" src="https://github.com/tcloc/localisation-guide/blob/main/Text Expansion.jpg" alt="Illustration depicting text expansion issues">
+</p>
+<p align="center">
+<strong>The size of UI elements, such as buttons, should automatically adapt to ensure that the UI is correctly displayed after localisation. In the example above, the translated label is too long to fit on the button.</strong>
+</p>
+
 * Avoid using fixed width/height constraints for buttons, text fields, dialog boxes and other UI elements.
 * Let the main container or wrapper adjust to the size of the elements contained within it.
 * If localisation into a right-to-left (RTL) language, such as Hebrew or Arabic, is required, use a modular UI design as this can be easily flipped.
+
+<p align="center">
+    <img width="600" src="https://github.com/tcloc/localisation-guide/blob/main/Text Flipscreen.jpg" alt="Illustration depicting RTL and LTR language displays">
+</p>
+
+<p align="center">
+<strong>Example of a flipped display - top: LTR language display and bottom: RTL language display
+</strong>
+</p>
