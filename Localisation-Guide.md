@@ -14,6 +14,7 @@ Localisation specialists are faced with many challenges when translating or prep
 UI texts that are optimised for localisation will also positively impact the overall quality and efficiency of the software and make it more user-friendly, as well as reduce the number of support tickets. Comprehensible UI texts also form the basis of good documentation and its translation.
 
 As part of the research for this guide, localisation professionals were invited to participate in a survey. Their experiences in localising UIs, including issues that they face, together with their recommendations to overcome these issues have been instrumental in creating the content for this guide.
+
 We hope that you find this guide useful in your work as a UI developer or designer. 
 ## 2	Language and Grammar
 ### 2.1	Unambiguity
