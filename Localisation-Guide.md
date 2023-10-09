@@ -53,5 +53,58 @@ It is important to research your target markets before selecting images or colou
 * Work with local experts or someone who is familiar with the target audience to determine the appropriateness of colour choice, visual style, photos and other illustrations.
 * If possible, use universally understood icons or localise them for each locale.
 
+***
+Some cultures interpret a pointing finger as a rude or insulting gesture.
+
+***
+* Collaborate with UI or UX designers and the localisation teams to ensure that the graphics  align with the intended message once they have been translated.
+* Engage local users or testers to evaluate localised graphics.
+* Avoid illustrations that are culturally specific to one locale, for example, an image of a sports celebrity may not be recognised in another culture. 
+
+### 3.2	Separation of Text
+Graphics with embedded text cannot easily be localised. The graphic may have to be recreated to insert the translated text. UI designers should try to avoid creating different graphics for each locale.
+* If possible, separate text from graphics: use numbered callouts or captions; use layers in the graphics file so that the text can be easily accessed and replaced.
+* If it is not possible to separate the text: use SVG files so that the text can be easily accessed for translation using XSLT; provide translators with clear instructions on how to localise it.
+
+### 3.3	Text Expansion
+Depending on the target language, the translated text can be much longer than the source text. It is important to allow for text expansion when designing your graphical interface.
+* Ensure that UI layouts allow for flexible placement of text.
+* Avoid designs where text is tightly integrated with graphics.
+* Position text in graphics or images so that there is space for expansion.
+* Convey text length limitations to the translators.
+* Provide visual examples of graphics or images where text is used.
+* Avoid using fixed positions for graphic elements as they may not fit with the translated texts. 
+### 3.4	Source Files
+Graph and chart legends or image captions are difficult to translate when they cannot be visualised or accessed in context.
+* Give localisation teams access to text layers by providing them with the image source files, such as .psd files for Photoshop.
+* Provide sources for charts and graphs, such as Excel sheets.
+* Maintain a version control system for graphic files to ensure localised graphics are organised and can be easily managed during updates and revisions.
+## 4	Context
+### 4.1	Product Onboarding
+Without a clear description or a visual demonstration of the product, language specialists have very little context about the elements that they are localising, and therefore make a direct translation, which can lead to problems.
+* If possible, organise a kick-off or onboarding meeting with the localisation team.
+* Provide a presentation of the product.
+* Provide a jargon-free description of the product and its purpose, understandable to a non-technical/non-expert audience.
+### 4.2	Localisation Brief
+Localisation specialists need as much contextual information on the product  as possible to enable them to understand its structure and purpose as well as the target audience.
+* Provide information on whether the copy to translate is part of a test or finalised for production release.
+* Provide contextual information for where elements such as buttons, menu items or messages appear in the product. This can be in the form of screenshots, mock-ups or a description of the cause of the message.
+* Decide on your target languages early in the project to avoid unnecessary design changes and retroactive modifications that can result from the varying word structures and alphabets of different languages. 
+* Provide information on the target audience: for example, age group, lifestyle, professional status and specify the tone of voice to employ, such as friendly or formal. 
+* Provide a description of  the characters in video games, and, if relevant, their gender. 
+* Provide information on user journeys and the whole product flow.
+* Provide information on the context of graphics: if possible, provide screenshots of the graphic in context and describe the intended message of the graphics. 
+* Provide information on the length restriction that applies to a string. If the translated string is longer than the space allocated on the user interface it may be truncated by the software.
+* Provide help texts and training guides.
+### 4.3	Forms of Communication
+Communication between the product developers and localisation specialists is key to the success of a localisation project.
+* Build relationships with UX designers, UI copy writers and tech writers. 
+* Convey important information to the localisation team.
+* Create an online forum to facilitate exchanges between localisers and developers.
+### 4.4	Testing
+The localisation process can be greatly improved by giving localisation specialists access to the product so that they can visualise both the source and target texts in context.
+* Allow translators to view an actual app or software UI so that they can see every label, message and tooltip as it appears to users.
+* For best results, work with translators or Language Service Providers (LSPs) that use CAT tools specialised in software localisation and enable translators to visualise the corresponding dialog boxes and UI elements as they translate. 
+* Involve localisers in testing and give them a chance to tweak the translation after testing.
 
 
