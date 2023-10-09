@@ -118,4 +118,46 @@ It is important to remember that other languages have different changes in certa
 * Try to avoid splitting strings. These lack context and may end up being translated incorrectly. If it’s unavoidable, clearly state how the strings fit together.
 * Keep placeholders to a minimum so that the translated text can be adapted grammatically.
 * Avoid variables or placeholders that are position dependent.
+### 5.2	Length of Strings
+A target language may be longer than the source language. This is especially the case when text is translated from English, which tends to be much shorter than some other languages, such as German or Turkish. You therefore need to consider this when writing UI text.
+* Reduce the length of the source content so that localisation specialists are still able to stay within character limits.
+* Allow for sufficient text expansion: up to 50% expansion from English.
 
+### 5.3	Additional Information
+Localising an UI is extremely difficult when strings lack context. Providing as much additional information as possible helps localisation specialists to understand the purpose of a string so that it can be translated correctly.
+* Provide meaningful identifiers that help to place each string within the product’s context.
+* Provide comments to state, for example, whether the string is button text, a menu title, a message, etc.
+* Provide images or screenshots of all the components or parts that make up the UI.
+
+### 5.4	Fonts
+Some fonts offer various alphabets and can support your localised UI better, while other fonts will likely cause problems in certain languages.
+* Use flexible, Unicode-compliant fonts.
+
+***
+➔	You can find a list of the most commonly used Unicode fonts on Wikipedia:
+[List of Unicode fonts](https://en.wikipedia.org/wiki/Unicode_font#List_of_Unicode_fonts) 
+
+➔	Unicode fonts are available to download for free from SIL International:
+[SIL International Unicode fonts](https://software.sil.org/fonts/)
+* Adapt the font size depending on the available space.
+### 5.5	Local Conventions
+Variables such as dates and times, currencies, units of measurement and phone numbers should be displayed in the correct format according to the device’s locale.
+* Use libraries to get your product to detect the right defaults, for example, whether temperatures should be shown in Celsius or Fahrenheit or in which format dates should be displayed.
+
+***
+Consider user preferences: don’t assume that users want the default settings based on where they’re currently located.
+
+***
+* Use the correct punctuation and formatting. For example: 
+
+***
+<p><strong>Numbers </strong>Some countries use a decimal point, others a decimal comma. Likewise, the thousands separator can be a space, full stop, comma or apostrophe.</p>
+<p><strong>Currencies </strong>Along with these differences in punctuation, the currency symbol is sometimes placed before the amount, in some countries afterwards.</p>
+
+***
+## 5.6	UI Design
+How you design the UI will affect whether it is displayed correctly after localisation. With a static design, it’s likely that the localised UI will not appear as intended.
+* Use a dynamic layout that allows for both text expansion and text contraction. That way, even if the UI is localised into other languages with content that is much longer or shorter, the design of the UI won’t be affected.
+* Avoid using fixed width/height constraints for buttons, text fields, dialog boxes and other UI elements.
+* Let the main container or wrapper adjust to the size of the elements contained within it.
+* If localisation into a right-to-left (RTL) language, such as Hebrew or Arabic, is required, use a modular UI design as this can be easily flipped.
