@@ -59,8 +59,12 @@ Some cultures interpret a pointing finger as a rude or insulting gesture.
 ***
 * Collaborate with UI or UX designers and the localisation teams to ensure that the graphics  align with the intended message once they have been translated.
 * Engage local users or testers to evaluate localised graphics.
-* Avoid illustrations that are culturally specific to one locale, for example, an image of a sports celebrity may not be recognised in another culture. 
-
+* Avoid illustrations that are culturally specific to one locale, for example, an image of a sports celebrity may not be recognised in another culture.
+  
+![Image of different species of trees](https://github.com/tcloc/localisation-guide/blob/main/Trees.jpg)
+<p align="center">
+    <img width="600" src="http://material-bread.org/logo-shadow.svg" alt="Material Bread logo">
+</p>
 ### 3.2	Separation of Text
 Graphics with embedded text cannot easily be localised. The graphic may have to be recreated to insert the translated text. UI designers should try to avoid creating different graphics for each locale.
 * If possible, separate text from graphics: use numbered callouts or captions; use layers in the graphics file so that the text can be easily accessed and replaced.
