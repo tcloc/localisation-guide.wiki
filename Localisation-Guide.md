@@ -1,8 +1,9 @@
 # A GUIDE TO CREATE LOCALISATION-FRIENDLY USER INTERFACES
+
 <p align="center">
-    <img width="600" src="https://github.com/tcloc/localisation-guide/blob/main/Trees.jpg" alt="Image of trees">
+    <img width="600" src="https://github.com/tcloc/localisation-guide/blob/main/Localization.jpg" alt="Image illustrating localization">
 </p>
-<p align="center">
+
 ## 1	Introduction
 This guide was created by a group of students studying for a master’s degree in Technical Communication and Localisation at the University of Strasbourg in France.
 
