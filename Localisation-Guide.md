@@ -64,9 +64,13 @@ It is important to research your target markets before selecting images or colou
 * If possible, use universally understood icons or localise them for each locale.
 
 
+***
+
 <p align="center">
     <img width="30" src="https://github.com/tcloc/localisation-guide/blob/main/Warning symbol.png" alt="Image illustrating localization">
  <strong> Some cultures interpret a pointing finger as a rude or insulting gesture.</strong></p>
+
+***
 
 * Collaborate with UI or UX designers and the localisation teams to ensure that the graphics  align with the intended message once they have been translated.
 * Engage local users or testers to evaluate localised graphics.
@@ -157,11 +161,13 @@ Some fonts offer various alphabets and can support your localised UI better, whi
 * Use flexible, Unicode-compliant fonts.
 
 ***
-➔	You can find a list of the most commonly used Unicode fonts on Wikipedia:
-[List of Unicode fonts](https://en.wikipedia.org/wiki/Unicode_font#List_of_Unicode_fonts) 
+<p align="center">➔	You can find a list of the most commonly used Unicode fonts on Wikipedia: 
+ <a href="https://en.wikipedia.org/wiki/Unicode_font#List_of_Unicode_fonts" > List of Unicode fonts </a></p>
+<p align="center">➔	Unicode fonts are available to download for free from SIL International:
+ <a href="https://en.wikipedia.org/wiki/Unicode_font#List_of_Unicode_fonts" > International Unicode fonts </a></p>
 
-➔	Unicode fonts are available to download for free from SIL International:
-[SIL International Unicode fonts](https://software.sil.org/fonts/)
+***
+
 * Adapt the font size depending on the available space.
 ### 5.5	Local Conventions
 
@@ -173,14 +179,14 @@ Variables such as dates and times, currencies, units of measurement and phone nu
 * Use libraries to get your product to detect the right defaults, for example, whether temperatures should be shown in Celsius or Fahrenheit or in which format dates should be displayed.
 
 ***
-Consider user preferences: don’t assume that users want the default settings based on where they’re currently located.
+<p align="center">Consider user preferences: don’t assume that users want the default settings based on where they’re currently located.</p>
 
 ***
 * Use the correct punctuation and formatting. For example: 
 
 ***
-<p><strong>Numbers </strong>Some countries use a decimal point, others a decimal comma. Likewise, the thousands separator can be a space, full stop, comma or apostrophe.</p>
-<p><strong>Currencies </strong>Along with these differences in punctuation, the currency symbol is sometimes placed before the amount, in some countries afterwards.</p>
+<p align="center"><strong>Numbers </strong>Some countries use a decimal point, others a decimal comma. Likewise, the thousands separator can be a space, full stop, comma or apostrophe.</p>
+<p align="center"><strong>Currencies </strong>Along with these differences in punctuation, the currency symbol is sometimes placed before the amount, in some countries afterwards.</p>
 
 ***
 ### 5.6	UI Design
@@ -200,7 +206,7 @@ How you design the UI will affect whether it is displayed correctly after locali
 * If localisation into a right-to-left (RTL) language, such as Hebrew or Arabic, is required, use a modular UI design as this can be easily flipped.
 
 <p align="center">
-    <img width="600" src="https://github.com/tcloc/localisation-guide/blob/main/Text Flipscreen.jpg" alt="Illustration depicting RTL and LTR language displays">
+    <img width="600" src="https://github.com/tcloc/localisation-guide/blob/main/Flipscreen.jpg" alt="Illustration depicting text expansion issues">
 </p>
 
 <p align="center">
