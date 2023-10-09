@@ -106,5 +106,16 @@ The localisation process can be greatly improved by giving localisation speciali
 * Allow translators to view an actual app or software UI so that they can see every label, message and tooltip as it appears to users.
 * For best results, work with translators or Language Service Providers (LSPs) that use CAT tools specialised in software localisation and enable translators to visualise the corresponding dialog boxes and UI elements as they translate. 
 * Involve localisers in testing and give them a chance to tweak the translation after testing.
+## 5	Technical Considerations
+### 5.1	Placeholders and Variables
+It is important to remember that other languages have different changes in certain circumstances, such as different grammar rules. Developers must ensure that placeholders and variables work with the syntax of all target languages.
+* Consider that in some languages, pluralisation depends on the number of things being described. For example:
 
+| English | 0 tickets | 1 ticket | 2 tickets | | | |
+--- | --- | ---| ---| ---| ---| ---
+|Polish | 0 biletów | 1 bilet |2-4 bilety |5-21 biletów |22-24 bilety |25-31 biletów |
+
+* Try to avoid splitting strings. These lack context and may end up being translated incorrectly. If it’s unavoidable, clearly state how the strings fit together.
+* Keep placeholders to a minimum so that the translated text can be adapted grammatically.
+* Avoid variables or placeholders that are position dependent.
 
