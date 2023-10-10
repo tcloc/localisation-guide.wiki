@@ -1,4 +1,4 @@
-# A GUIDE TO CREATE LOCALISATION-FRIENDLY USER INTERFACES
+# A GUIDE TO CREATING LOCALISATION-FRIENDLY USER INTERFACES
 
 <p align="center">
     <img width="600" src="https://github.com/tcloc/localisation-guide/blob/main/Localization.jpg" alt="Image illustrating localization">
