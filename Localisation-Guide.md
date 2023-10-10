@@ -34,6 +34,14 @@ It is much easier for language specialists to localise a product when the UI tex
 * Keep text as short as possible but long enough to make sense.
 * Write in complete sentences wherever possible, such as messages without character limits.
 
+***
+<div align="center"> 
+<p>UI text should be unambiguous. Leaving out prepositions may lead to problems in identifying the relation between consecutive nouns. For example:</p>
+<p><strong>INSTEAD OF</strong> Press button unlock door. </p>
+<p><strong>USE</strong> Press button to unlock door. </p>
+</div>
+***
+
 * Ensure that your text is free from typos and grammar mistakes.
 * Ask someone who isn’t familiar with the product if they understand the text.
 ### 2.2	Tone of Voice
