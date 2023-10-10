@@ -40,6 +40,7 @@ It is much easier for language specialists to localise a product when the UI tex
 <p><strong>INSTEAD OF</strong> Press button unlock door. </p>
 <p><strong>USE</strong> Press button to unlock door. </p>
 </div>
+
 ***
 
 * Ensure that your text is free from typos and grammar mistakes.
