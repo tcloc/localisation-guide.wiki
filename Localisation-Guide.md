@@ -154,7 +154,19 @@ It is important to remember that other languages have different grammar rules, f
 |Polish | 0 biletów | 1 bilet |2-4 bilety |5-21 biletów |22-24 bilety |25-31 biletów |
 
 * Try to avoid splitting strings. These lack context and may end up being translated incorrectly. If it’s unavoidable, clearly state how the strings fit together.
-* Keep placeholders to a minimum so that the translated text can be adapted grammatically.
+* Keep placeholders to a minimum to avoid problems that may arise where translated text has to adapt to agree with the value that will replace the placeholder.
+
+***
+<div align = "center">The English string below contains a placeholder  {fromCountry}:
+<p>You're coming from {fromCountry}.</p>
+<p>Depending on the value that replaces {fromCountry}, the French translation may be:</p>
+<p>Vous venez <strong>de</strong> {fromCountry}.</p>
+<p>OR Vous venez <strong>du</strong> {fromCountry}.</p>
+<p>OR Vous venez <strong>d'</strong>{fromCountry}.</p>
+</div>
+
+***
+
 * Avoid variables or placeholders that are position dependent.
 ### 5.2	Length of Strings
 A target language may be longer than the source language. This is especially the case when text is translated from English, which tends to be much shorter than some other languages, such as German or Turkish. You therefore need to consider this when writing UI text.
