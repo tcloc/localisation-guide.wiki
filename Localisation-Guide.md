@@ -145,7 +145,8 @@ The localisation process can be greatly improved by giving localisation speciali
 * Involve localisers in testing and give them a chance to tweak the translation after testing.
 ## 5	Technical Considerations
 ### 5.1	Placeholders and Variables
-It is important to remember that other languages have different changes in certain circumstances, such as different grammar rules. Developers must ensure that placeholders and variables work with the syntax of all target languages.
+It is important to remember that other languages have different grammar rules, for example, word endings that change according to the circumstances. Developers must ensure that placeholders and variables work with the syntax of all target languages.
+
 * Consider that in some languages, pluralisation depends on the number of things being described. For example:
 
 | English | 0 tickets | 1 ticket | 2 tickets | | | |
