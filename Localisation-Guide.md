@@ -218,7 +218,7 @@ How you design the UI will affect whether it is displayed correctly after locali
 * Use a dynamic layout that allows for both text expansion and text contraction. That way, even if the UI is localised into other languages with content that is much longer or shorter, the design of the UI won’t be affected.
 
 <p align="center">
-    <img width="600" src="https://github.com/tcloc/localisation-guide/blob/main/Text%20Expansion.png" alt="Illustration depicting text expansion issues">
+    <img width="600" src="https://github.com/tcloc/localisation-guide/blob/main/Text_Expansion.png" alt="Illustration depicting text expansion issues">
 </p>
 <p align="center">
 <strong>The size of UI elements, such as buttons, should automatically adapt to ensure that the UI is correctly displayed after localisation. In the example above, the translated label is too long to fit on the button.</strong>
