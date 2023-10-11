@@ -66,13 +66,20 @@ Along with terminology, it is important to be consistent with grammar and the st
 * Keep terminology consistent.
 * Be consistent with verb tenses.
 * Be consistent with the form of address.
-* Keep the wording in an UI element the same.
+* Use consistent wording for UI elements.
+***
+<div align = "center">
+<p><b>Example:</b> You shouldn't have the dialog titles "Creating tasks" and "Create a note" – they should have the same structure:</p>
+<p>EITHER "Create a task" and "Create a note" OR "Creating tasks" and "Creating notes"</p>
+</div>
+
+***
+
 ## 3	Graphics
 ### 3.1	Culture Appropriateness
 It is important to research your target markets before selecting images or colour schemes for your graphical interface to avoid cultural _faux pas_. Certain images may cause offence and colours may convey different meanings in different cultures. 
 * Work with local experts or someone who is familiar with the target audience to determine the appropriateness of colour choice, visual style, photos and other illustrations.
 * If possible, use universally understood icons or localise them for each locale.
-
 
 ***
 
@@ -157,7 +164,7 @@ It is important to remember that other languages have different grammar rules, f
 * Keep placeholders to a minimum to avoid problems that may arise where translated text has to adapt to agree with the value that will replace the placeholder.
 
 ***
-<div align = "center">The English string below contains a placeholder  {fromCountry}:
+<div align = "center">The English string below contains a placeholder {fromCountry}:
 <p>You're coming from {fromCountry}.</p>
 <p>Depending on the value that replaces {fromCountry}, the French translation may be:</p>
 <p>Vous venez <strong>de</strong> {fromCountry}.</p>
@@ -208,8 +215,8 @@ Variables such as dates and times, currencies, units of measurement and phone nu
 * Use the correct punctuation and formatting. For example: 
 
 ***
-<p align="center"><strong>Numbers </strong>Some countries use a decimal point, others a decimal comma. Likewise, the thousands separator can be a space, full stop, comma or apostrophe.</p>
-<p align="center"><strong>Currencies </strong>Along with these differences in punctuation, the currency symbol is sometimes placed before the amount, in some countries after.</p>
+<p align="center"><strong>Numbers:</strong> Some countries use a decimal point, others a decimal comma. Likewise, the thousands separator can be a space, full stop, comma or apostrophe.</p>
+<p align="center"><strong>Currencies:</strong> Along with these differences in punctuation, the currency symbol is sometimes placed before the amount, in some countries after.</p>
 
 ***
 ### 5.6	UI Design
