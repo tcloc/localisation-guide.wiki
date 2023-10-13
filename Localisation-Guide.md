@@ -204,6 +204,7 @@ Some fonts offer various alphabets and can support your localised UI better, whi
 <p align="center">
     <img width="600" src="https://github.com/tcloc/localisation-guide/blob/main/Currency.jpg" alt="Illustration depicting different currencies">
 </p>
+
 Variables such as dates and times, currencies, units of measurement and phone numbers should be displayed in the correct format according to the device’s locale.
 
 * Use libraries to get your product to detect the right defaults, for example, whether temperatures should be shown in Celsius or Fahrenheit or in which format dates should be displayed.
